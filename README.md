@@ -1,10 +1,10 @@
-# 💰 Smart Expense Splitter
+# Smart Expense Splitter
 
 Upload a bill image, extract the total amount with OCR, and split it equally among friends.
 
 ---
 
-## 🗂️ Project Structure
+## Project Structure
 
 ```
 Smart_Expense_Splitter/
@@ -15,7 +15,7 @@ Smart_Expense_Splitter/
 
 ---
 
-## ⚙️ Setup
+## Setup
 
 ### 1. Clone / Open the project
 
@@ -33,7 +33,7 @@ PORT=5000
 CLIENT_URL=http://localhost:5173
 ```
 
-> 💡 If you skip this step, the app still works — OCR and splitting will function, but results won't persist to a database.
+> If you skip this step, the app still works — OCR and splitting will function, but results won't persist to a database.
 
 ### 3. Install all dependencies
 
@@ -45,7 +45,7 @@ This installs root, server, and client dependencies in one command.
 
 ---
 
-## ▶️ Running the App
+## Running the App
 
 ### Development (both servers together)
 
@@ -68,7 +68,7 @@ cd client && npm run dev
 
 ---
 
-## 🔗 API Endpoints
+## API Endpoints
 
 | Method | URL | Description |
 |--------|-----|-------------|
@@ -79,7 +79,7 @@ cd client && npm run dev
 
 ---
 
-## 🧰 Tech Stack
+## Tech Stack
 
 | Layer | Technology |
 |-------|-----------|
